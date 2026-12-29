@@ -1,0 +1,10 @@
+name: engineering-handoff
+model_api: google-cloud/gemma-4-26b
+install: >-
+  uv venv --python 3.12 /opt/harness/venv
+  && uv pip install --python /opt/harness/venv/bin/python -r {src}/requirements.txt
+serve: /opt/harness/venv/bin/python {src}/serve.py
+env:
+  PLE_MODE: "guarded"
+  PLE_CONTEXT_CHARS: "100000"
+  PLE_OUTPUT_TOKENS: "8192"

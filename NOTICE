@@ -1,0 +1,8 @@
+The WebSocket and MCP transport in taskbridge.py is an unmodified copy of
+sample_submissions/taskbridge.py from google-research/ple at commit
+40357c967e22240509792623c54ffd4a61e044d3. Copyright 2026 Google LLC.
+Its Apache License, Version 2.0, is reproduced in LICENSE.
+
+The remaining Python code implements a separate harness contributed by
+taishuo under Apache-2.0. The license covers the source code. Task data
+and model weights are obtained separately under their respective terms.

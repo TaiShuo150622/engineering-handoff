@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+  "created": "2026-12-29T14:23:01Z",
+  "harness": {
+    "name": "engineering-handoff",
+    "model_api": "google-cloud/gemma-4-26b",
+    "tree": "f21b8aebca87eb8c28d9674070219b93d66e2882d7a25fa136da99497821abbc",
+    "files": {
+      ".gitignore": "100644 c2fa493dc43980031ea5692bdb4dce365ec9487b",
+      "LICENSE": "100644 261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "NOTICE": "100644 a2d7e046e7bf60434c3d1e839bd96a434ae65010",
+      "README.md": "100644 0c73066ed7f49ce1f16cec6f56e556b7b92950b2",
+      "client.py": "100644 09c02f8c04061fdc3f2666ff60ec8cd88248b51d",
+      "handoff.py": "100644 f8e5ac0c091bfea2a048c6139227bdc760eaf9c0",
+      "harness.py": "100644 29f32f48f74350b6405950d98fd3b4c67d6e229d",
+      "inspection.py": "100644 247e1b59a19d37655ed070f220504326b6227f47",
+      "requirements.txt": "100644 b978272b7d5b8af0192b8dc54b72d09bc33272b9",
+      "serve.py": "100644 9f27e5b7c2ad6301315dd866442f41cdf7b37ac3",
+      "submission.yaml": "100644 3d674b98e73a6cbf9847921c61f23231a5cc5f9a",
+      "taskbridge.py": "100644 26cc3d6cf8dbcaed859731ce9a6881f4ca8bfe40"
+    },
+    "commit": "1621ad9186f3407bf31cad8815c0c5aace73d4f9",
+    "dirty": false
+  },
+  "tasks": {
+    "data-hall-mep-routing": {
+      "run": "out-run02",
+      "trial": "data-hall-mep-routing__mbjPakA",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": "f21b8aebca87eb8c28d9674070219b93d66e2882d7a25fa136da99497821abbc",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py": "5acc08f8b5f824708eb3b110098edd14d53e0c0a"
+      },
+      "final_message": "8f5f151ebde6ea2cca92ff44df6b31268211462d",
+      "deleted": [],
+      "skipped": []
+    }
+  }
+}
